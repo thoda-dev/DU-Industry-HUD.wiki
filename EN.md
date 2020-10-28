@@ -67,6 +67,18 @@ Important parameters for storage (in lua parameters):
 
 By editing lua parameters on the Master Program, you can customize some options
 
+- enableRefinerMonitoring: enable or disable the Refiners monitoring
+- enableAssemblyMonitoring: enable or disable the Assembly lines monitoring
+- enableSmelterMonitoring: enable or diasble the Smelters monitoring
+- enableChemicalMonitoring: enable or disable the Chemical industries monitoring
+- enableElectronicsMonitoring: enable or disable the Electronics Industries monitoring
+- enableGlassMonitoring: enable or disable the Glass Furnace monitoring
+- enableHoneycombMonitoring: enable or disable the Honeycomb Refineries monitoring
+- enableRecyclerMonitoring: enable or disable the Recyclers monitoring
+- enableMetalworkMonitoring: enable or disable the Metalworks monitoring
+- enable3DPrinterMonitoring: enable or disable the 3D Printers monitoring
+- enableTransferMonitoring: enable or disable the transfer units monitoring
+- enableContainerMonitoring: enable or disable the containers and hubs monitoring
 - refreshSpeed : the refresh tick time in seconds (set to 1 by default)
 - elementsByPage : How many elements are displayed on each page on the HUD (set to 20 by default)
 - dateFormat : The format of the date and time displayed on the HUD (set by defaut to "en", "fr" is possible, more options will come later)
