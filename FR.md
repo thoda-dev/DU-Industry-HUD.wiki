@@ -70,8 +70,20 @@ Paramètres important pour la supervision du stockage (dans les paramètres lua)
 
 #### Options
 
-En modifiant les paramètres LUA, vous trouverez aussi ces options
+En modifiant les paramètres LUA, vous trouverez aussi ces options:
 
+- enableRefinerMonitoring: active ou désactive la supervision des Raffineurs
+- enableAssemblyMonitoring: active ou désactive la supervision des Lignes d'assemblage
+- enableSmelterMonitoring: active ou désactive la supervision des Fonderies
+- enableChemicalMonitoring: active ou désactive la supervision des Industries chimiques
+- enableElectronicsMonitoring: active ou désactive la supervision des Industries électroniques
+- enableGlassMonitoring: active ou désactive la supervision des Fours de verrerie
+- enableHoneycombMonitoring: active ou désactive la supervision desRaffineries d'alvéoles
+- enableRecyclerMonitoring: active ou désactive la supervision des Recycleurs
+- enableMetalworkMonitoring: active ou désactive la supervision des Industries métalurgiques
+- enable3DPrinterMonitoring: active ou désactive la supervision des Imprimantes 3D
+- enableTransferMonitoring: active ou désactive la supervision des unités de transfert
+- enableContainerMonitoring: active ou désactive la supervision des conteneurs et pôles de conteneurs
 - refreshSpeed : la vitesse d'actualisation des données machines en secondes (1 par défaut)
 - elementsByPage : combien d'éléments sont affichés sur chaque page du HUD (20 par defaut)
 - dateFormat : le format de la date et de l'heure sur le HUD (par défaut sur "en", "fr" est possible, d'autres formats seront ajoutés plus tard)
