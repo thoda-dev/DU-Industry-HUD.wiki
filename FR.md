@@ -33,7 +33,7 @@ Pour plus de détails, vous pouvez vous référer au schéma de montage plus bas
 
 Comme pour le Data Collection Program, il suffit de copier le contenu du fichier [config.json](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/Master%20program/config.json) qui se trouve dans le dossier `Master Program` puis, sur le panneau de programmation, collez la configuration lua.
 
-Ce panneau de programmation doit être relié a un émetteur (emitter) et à toutes les banques de données utilisée pour les Data Collection Program.
+Ce panneau de programmation doit être relié a un émetteur (emitter), a l'unité centrale (core) du construct et à toutes les banques de données utilisée pour les Data Collection Program.
 
 **Modifications requises :**
 
