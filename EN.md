@@ -36,7 +36,7 @@ Simply copy the json configuration from the Master Program directory and paste i
 
 This programming board must be linked to the core.
 
-This programming board must be linked to an emitter and to all the databanks used for Data Collection part.
+This programming board must be linked to an emitter, to the core unit of the construct and to all the databanks used for Data Collection part.
 
 **Modification required :**
 
