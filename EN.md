@@ -51,6 +51,7 @@ You can also set the same channel on several machine types if you are using on r
 
 To enable a container for the monitoring, you must rename it.
 The name must start by `MONIT_` followed by the name of the item inside
+The prefix `MONIT_` can be change by editing the lua parameter `containerMonitoringPrefix`
 Only one item by container is working as is it still not possible to determine all items inside a container.
 If the item is not valid or can't be found, the item type display will be "error".
 
