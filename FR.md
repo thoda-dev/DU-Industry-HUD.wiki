@@ -53,6 +53,7 @@ Vous pouvez la désactiver si vous ne l'utilisez pas.
 Pour qu'un conteneur ou un pôle de conteneur (hub) apparaisse dans la liste, vous devez d'abord le renommer.
 
 Le nom doit commencer par `MONIT_` suivi du nom de l'objet qu'il contient (en anglais).
+Le préfixe `MONIT_` peut être modifié dans les paramètres LUA en changeant la valeur de `containerMonitoringPrefix`
 
 Il n'est pas possible de déterminer les différents objets dans un conteneur, il faut donc que ce conteneur ne contienne qu'un seul type d'objet pour que ça fonctionne.
 
