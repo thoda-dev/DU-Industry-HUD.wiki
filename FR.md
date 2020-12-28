@@ -29,8 +29,6 @@ Faites un clic droit sur le récepteur pour définir le canal par défaut qu'il 
 
 Connectez ensuite le panneau de programmation sur les machines que vous souhaitez superviser.
 
-Pour plus de détails, vous pouvez vous référer au schéma de montage plus bas.
-
 #### Master Program
 
 Comme pour le Data Collection Program, il suffit de copier le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20program/config.json) qui se trouve dans le dossier `Master Program` puis, sur le panneau de programmation, collez la configuration lua.
@@ -42,8 +40,6 @@ Si vous souhaitez utiliser la fonction de controle des machines, il devra aussi 
 Si vous avez peu de machines d'un même type, et que vous les avez raccordées a un même récepteur, vous pouvez saisir la même valeur dans plusieurs champs.
 
 Si vous n'avez pas un certain type de machine, ce n'est pas important, le canal peut contenir n'importe quelle valeur, il ne sera pas utilisé.
-
-Chacun de ses canaux sera utilisé pour rafraichir les données du type de machine sélectionné.
 
 #### Options
 
