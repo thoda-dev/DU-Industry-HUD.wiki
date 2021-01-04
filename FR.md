@@ -44,9 +44,11 @@ Si vous n'avez pas un certain type de machine, ce n'est pas important, le canal 
 #### Mounting Scheme
 
 For monitoring Only:
+
 ![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_MONITORING.jpg?raw=true)
 
 Full Mounting With Control:
+
 ![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
 
 #### Options
