@@ -51,6 +51,16 @@ Full Mounting With Control:
 
 ![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
 
+#### Schema de montage
+
+Uniquement pour la supervision :
+
+![Monitoring Only Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_MONITORING.jpg?raw=true)
+
+Montage complet avec contrôle des machines :
+
+![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
+
 #### Options
 
 En modifiant les paramètres LUA, vous trouverez aussi ces options:
