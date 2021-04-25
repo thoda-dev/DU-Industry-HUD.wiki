@@ -17,7 +17,7 @@ For the both programs, you do not have to rename any slot, the script will detec
 
 *This program is not required if you only want to monitor machine status, it's only used in machine control*
 
-Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) file from the Machine Control Program directory and paste it on a programming board in game. (Right clic > advanced > copy lua configuration from clipboard)
+Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) file from the Machine Control Program directory and paste it on a programming board in game. (Right click > advanced > copy lua configuration from clipboard)
 
 This programming board must be connected to a databank.
 
