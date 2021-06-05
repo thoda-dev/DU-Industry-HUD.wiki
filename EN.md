@@ -60,3 +60,4 @@ By editing lua parameters on the Master Program, you can customize some options
 - summertime : if your contry is using summer time, enable that option (not enabled by default)
 - maxAmountOfElementsLoadedBySecond: by default to 2000, if cpu load errors at start, lower that value
 - maxAmountOfRecipeLoadedBySecond: by default to 10, if cpu load errors on page load, lower that value
+- contentFontSize: size of the font of the content of all pannels in pixels (default to 15)
