@@ -82,3 +82,4 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options:
 - summertime : Si votre pays utilise l'heure d'été et applique le changement d'heure vous pouvez activer cette option (elle est désactivée par défaut)
 - maxAmountOfElementsLoadedBySecond: par défaut sur 2000, indique le nombre d'élément chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreur de CPU au démarrage du programme
 - maxAmountOfRecipeLoadedBySecond: par défaut sur 10, indique le nombre de recettes chargées depuis le core par seconde chaque fois qu'une nouvelle page est affichée, si vous rencontrez des erreurs de CPU au changement de page, diminuez cette valeur
+- contentFontSize: taille de la police de caractère pour le contenu des différents volets en pixels (par défaut 15)
