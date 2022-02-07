@@ -39,6 +39,16 @@ If you see a machine type you do not have on your construct, just skip it, it wi
 
 You can also set the same channel on several machine types if you are using on receiver for several machines types.
 
+#### Mounting Scheme
+
+For monitoring Only:
+
+![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_MONITORING.jpg?raw=true)
+
+Full Mounting With Control:
+
+![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
+
 #### Options
 
 By editing lua parameters on the Master Program, you can customize some options
