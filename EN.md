@@ -53,6 +53,7 @@ Full Mounting With Control:
 
 By editing lua parameters on the Master Program, you can customize some options
 
+- fontSize: change the size of the text in the HUD
 - enableRefinerMonitoring: enable or disable the Refiners monitoring
 - enableAssemblyMonitoring: enable or disable the Assembly lines monitoring
 - enableSmelterMonitoring: enable or diasble the Smelters monitoring
