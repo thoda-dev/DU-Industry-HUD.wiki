@@ -55,6 +55,7 @@ Montage complet avec contrôle des machines :
 
 En modifiant les paramètres LUA, vous trouverez aussi ces options:
 
+- fontSize: modifie la taille du texte dans le HUD
 - enableRefinerMonitoring: active ou désactive la supervision des Raffineurs
 - enableAssemblyMonitoring: active ou désactive la supervision des Lignes d'assemblage
 - enableSmelterMonitoring: active ou désactive la supervision des Fonderies
