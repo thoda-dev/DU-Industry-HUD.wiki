@@ -49,11 +49,24 @@ Full Mounting With Control:
 
 ![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
 
+#### Storage Monitoring
+
+To add a container to the system, you must rename it following that pattern: `<prefix>_<itemId>`
+For a Hub, you must use that pattern: `<prefix>_<itemId>_<containserSize>_<amountOfContainers>`
+
+- `<prefix>`: the prefix that enable monitoring, by default `MONIT`, see options to customize it
+- `<itemId>`: The ID of the item in the game database, you can search the ID of item here: https://du-lua.dev/#/items
+- `<containerSize>`: if a hub, the size of the containers linked (default to XS), valid options are `xs`, `s`, `m`, `l`, `xl`, `xxl`
+- `<amountOfContainers>`: if a hub, the amount of containers linked
+
 #### Options
 
 By editing lua parameters on the Master Program, you can customize some options
 
 - fontSize: change the size of the text in the HUD
+- displayType : default displayTypeav, ailable options: 0=ALL, 1=Table, 2=Augmented Reality
+- displayMode : default displayMode, ailable options: 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- showRecipeData : Display or not recipe ingredients on the machine detail
 - enableRefinerMonitoring: enable or disable the Refiners monitoring
 - enableAssemblyMonitoring: enable or disable the Assembly lines monitoring
 - enableSmelterMonitoring: enable or diasble the Smelters monitoring
@@ -65,10 +78,20 @@ By editing lua parameters on the Master Program, you can customize some options
 - enableMetalworkMonitoring: enable or disable the Metalworks monitoring
 - enable3DPrinterMonitoring: enable or disable the 3D Printers monitoring
 - enableTransferMonitoring: enable or disable the transfer units monitoring
-- enableRemoteControl: enable the HUD to control machines (start/stop/batch/maintain)
 - elementsByPage : How many elements are displayed on each page on the HUD (set to 20 by default)
-- dateFormat : The format of the date and time displayed on the HUD (set by defaut to "en", "fr" is possible, more options will come later)
-- summertime : if your contry is using summer time, enable that option (not enabled by default)
-- maxAmountOfElementsLoadedBySecond: by default to 2000, if cpu load errors at start, lower that value
-- maxAmountOfRecipeLoadedBySecond: by default to 10, if cpu load errors on page load, lower that value
-- contentFontSize: size of the font of the content of all pannels in pixels (default to 15)
+- maxAmountOfElementsLoadedByFrame: By default 500, the number of element loaded by frame when starting the script, if you have CPU Load Error on start, lower that value
+- machinesRefreshedByFrame: By default 100, the amount of machines and storage elements updated by frame if you are playing at 30 FPS, you will refresh 3000 industries and 3000 each second
+- channel_for_refiner: By default "receiver_refiner"  receiver channel to send orders to refiners
+- channel_for_assembly: By default "receiver_assembly"  receiver channel to send orders to assembly lines
+- channel_for_smelter: By default "receiver_smelters"  receiver channel to send orders to smelters
+- channel_for_chemical: By default "receiver_chemical"  receiver channel to send orders to chemical indutries
+- channel_for_electronics: By default "receiver_electronics"  receiver channel to send orders to electronic industries
+- channel_for_glass: By default "receiver_glass"  receiver channel to send orders to glass furnace
+- channel_for_honeycomb: By default "receiver_honeycomb_recycler"  receiver channel to send orders to honeycomb refiniries
+- channel_for_recycler: By default "receiver_honeycomb_recycler"  receiver channel to send orders to recylers
+- channel_for_metalwork: By default "receiver_metalworks"  receiver channel to send orders to metalworks
+- channel_for_3d_printer: By default "receiver_3dprinters"  receiver channel to send orders to 3d printers
+- channel_for_transfer: By default "receiver_transfert"  receiver channel to send orders to tranfer units
+- containerProficiencyLvl : The level of Container Proficiency you deployed your containers with
+- containerOptimizationLvl : The level of Container Optimization you deployed your containers with
+- storages_prefix_list : By default 's1,s2,s3,s4,s5,s6,s7,s8,s9' the list of prefixes supported for storage monitoring in the container names, comma separated, without spaces and _
