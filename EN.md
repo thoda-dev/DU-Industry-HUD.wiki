@@ -54,7 +54,7 @@ Full Mounting With Control:
 To add a container to the system, you must rename it following that pattern: `<prefix>_<itemId>`
 For a Hub, you must use that pattern: `<prefix>_<itemId>_<containserSize>_<amountOfContainers>`
 
-- `<prefix>`: the prefix that enable monitoring, by default `MONIT`, see options to customize it
+- `<prefix>`: must be replaced by a prefix, you can set several prefixes to monitor your containers or hubs, by default, the prefixes from the script https://github.com/Jericho1060/du-storage-monitoring are available (s1, s2, s3, s4, s5, s6, s7, s8, s9) but others can be added in lua parameters, there is no limit
 - `<itemId>`: The ID of the item in the game database, you can search the ID of item here: https://du-lua.dev/#/items
 - `<containerSize>`: if a hub, the size of the containers linked (default to XS), valid options are `xs`, `s`, `m`, `l`, `xl`, `xxl`
 - `<amountOfContainers>`: if a hub, the amount of containers linked
