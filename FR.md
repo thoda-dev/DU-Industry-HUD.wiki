@@ -51,11 +51,28 @@ Montage complet avec contrôle des machines :
 
 ![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
 
+#### Supervision du stockage
+
+Le HUD permet de suivre le contenu d'un grand nombre de conteneur a condition de bien les nommer et qu'il ne contiennent qu'un seul type d'objets.
+
+Vous devez les renommer en respectant le modèle suivant:
+- `<prefix>_<itemId>_<containserSize>_<amountOfContainers>` pour les HUB (connexion de conteneurs)
+- `<prefix>_<itemId>` pour les conteneurs seuls
+
+Voici le détail de chacune des parties du modèle:
+- `<prefix>` : doit être remplacé par un préfixe, il peut y en avoir plusieurs de spécifiés dans un paramètre LUA, par défaut, les préfixes du script https://github.com/Jericho1060/du-storage-monitoring sont disponible (s1, s2, s3, s4, s5, s6, s7, s8, s9) mais d'autres peuvent être ajoutés, il n'y a pas de limites
+- `<itemId>` : l'ID unique de l'objet dans la base de données de Dual Universe. La liste des ID disponibles avec une fonction de recherche en français est disponible ici : https://du-lua.dev
+- `<containserSize>` : la taille des conteneurs liés au HUD, ils doivent tous être de la même taille. Les valeurs possibles sont XS, S, M, L, XL, XXL. Le script ne supporte pour le moment que les conteneurs basiques
+- `<amountOfContainers>` : le nombre de conteneurs reliés au hub
+
 #### Options
 
 En modifiant les paramètres LUA, vous trouverez aussi ces options:
 
 - fontSize: modifie la taille du texte dans le HUD
+- displayType : le displayType du HUD par défaut, par défaut sur 0, les valeurs possibles sont :  0=ALL, 1=Table, 2=Augmented Reality
+- displayMode : le displayMode du HUD par défaut, par défaut sur 0, les valeurs possibles sont : 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- showRecipeData : Afficher les ingrédients de la recette sur le détail des machines ou non
 - enableRefinerMonitoring: active ou désactive la supervision des Raffineurs
 - enableAssemblyMonitoring: active ou désactive la supervision des Lignes d'assemblage
 - enableSmelterMonitoring: active ou désactive la supervision des Fonderies
@@ -67,10 +84,20 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options:
 - enableMetalworkMonitoring: active ou désactive la supervision des Industries métalurgiques
 - enable3DPrinterMonitoring: active ou désactive la supervision des Imprimantes 3D
 - enableTransferMonitoring: active ou désactive la supervision des unités de transfert
-- enableRemoteControl: active ou pas le controle des machines (activé par défaut) (start/stop/batch/maintain)
 - elementsByPage : combien d'éléments sont affichés sur chaque page du HUD (20 par defaut)
-- dateFormat : le format de la date et de l'heure sur le HUD (par défaut sur "en", "fr" est possible, d'autres formats seront ajoutés plus tard)
-- summertime : Si votre pays utilise l'heure d'été et applique le changement d'heure vous pouvez activer cette option (elle est désactivée par défaut)
-- maxAmountOfElementsLoadedBySecond: par défaut sur 2000, indique le nombre d'élément chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreur de CPU au démarrage du programme
-- maxAmountOfRecipeLoadedBySecond: par défaut sur 10, indique le nombre de recettes chargées depuis le core par seconde chaque fois qu'une nouvelle page est affichée, si vous rencontrez des erreurs de CPU au changement de page, diminuez cette valeur
-- contentFontSize: taille de la police de caractère pour le contenu des différents volets en pixels (par défaut 15)
+- maxAmountOfElementsLoadedByFrame: par défaut sur 500, indique le nombre d'élément chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreur de CPU au démarrage du programme
+- machinesRefreshedByFrame: par défaut sur 100, indique le nombre de machines ou conteneurs raffraichis par frame sut votre pc, si vous jouez en 30 FPS, vous pourrez donc recharger 3000 machines et 3000 conteneurs par seconde
+- channel_for_refiner : par défaut sur "receiver_refiner" le canal du récepteur pour contrôler les raffineries de minerai
+- channel_for_assembly : par défaut sur "receiver_assembly" le canal du récepteur pour contrôler les lignes d'assemblage
+- channel_for_smelter : par défaut sur "receiver_smelters" le canal du récepteur pour contrôler les fonderies
+- channel_for_chemical : par défaut sur "receiver_chemical"  le canal du récepteur pour contrôler les industries chimiques
+- channel_for_electronics : par défaut sur "receiver_electronics" le canal du récepteur pour contrôler les industries électroniques
+- channel_for_glass : par défaut sur "receiver_glass" le canal du récepteur pour contrôler les fours de verrerie
+- channel_for_honeycomb : par défaut sur "receiver_honeycomb_recycler" le canal du récepteur pour contrôler les raffineries alvéolaires
+- channel_for_recycler : par défaut sur "receiver_honeycomb_recycler" le canal du récepteur pour contrôler les recycleurs
+- channel_for_metalwork : par défaut sur "receiver_metalworks" le canal du récepteur pour contrôler les industries métalurgiques
+- channel_for_3d_printer : par défaut sur "receiver_3dprinters" le canal du récepteur pour contrôler les imprimantes 3D
+- channel_for_transfer : par défaut sur "receiver_transfert"  le canal du récepteur pour contrôler les unités de transfert
+- containerProficiencyLvl : le niveau du talent avec lequel les conteneurs ont été posés
+- containerOptimizationLvl : le niveau du talent avec lequel les conteneurs ont été posés
+- storages_prefix_list : par défaut sur 's1,s2,s3,s4,s5,s6,s7,s8,s9' la liste des préfixes supportés pour la supervision du stockage, séparés par des virgules, sans espaces et sans les _
