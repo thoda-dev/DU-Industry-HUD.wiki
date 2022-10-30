@@ -66,6 +66,7 @@ By editing lua parameters on the Master Program, you can customize some options
 - fontSize: change the size of the text in the HUD
 - displayType : default displayTypeav, ailable options: 0=ALL, 1=Table, 2=Augmented Reality
 - displayMode : default displayMode, ailable options: 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- sortingType : default sorting of elements in table: 1=Element Name, 2=Item in containers or product of industries, 3=Element ID
 - showRecipeData : Display or not recipe ingredients on the machine detail
 - enableRefinerMonitoring: enable or disable the Refiners monitoring
 - enableAssemblyMonitoring: enable or disable the Assembly lines monitoring
