@@ -72,6 +72,7 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options:
 - fontSize: modifie la taille du texte dans le HUD
 - displayType : le displayType du HUD par défaut, par défaut sur 0, les valeurs possibles sont :  0=ALL, 1=Table, 2=Augmented Reality
 - displayMode : le displayMode du HUD par défaut, par défaut sur 0, les valeurs possibles sont : 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- sortingType : le trie par défaut des éléments dans la vue en table : 1=Nom de l'élément, 2=Object dans le conteneur ou produit de l'industrie, 3=ID de l'élément
 - showRecipeData : Afficher les ingrédients de la recette sur le détail des machines ou non
 - enableRefinerMonitoring: active ou désactive la supervision des Raffineurs
 - enableAssemblyMonitoring: active ou désactive la supervision des Lignes d'assemblage
