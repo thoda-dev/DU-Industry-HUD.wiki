@@ -31,7 +31,7 @@ Connectez ensuite le panneau de programmation sur les machines que vous souhaite
 
 #### Master Program
 
-Comme pour le Data Collection Program, il suffit de copier le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20program/config.json) qui se trouve dans le dossier `Master Program` puis, sur le panneau de programmation, collez la configuration lua.
+Comme pour le Data Collection Program, il suffit de copier le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20Program/config.json) qui se trouve dans le dossier `Master Program` puis, sur le panneau de programmation, collez la configuration lua.
 
 ***Si vous souhaitez intégrer le suivi des schémas, vous devez relier sur ce panneau de programmation, avant tous les autres liens, le conteneur contenant tous les schémas de votre industrie.***
 
