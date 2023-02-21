@@ -2,10 +2,10 @@
 
 ### Introduction
 
-This HUD is using two différent programs :
+This HUD is using two different programs :
 
 - Master Program : the one that is displaying the HUD on the user screen
-- Machine Control  Program : Not required for monitoring, it's the program that is used to control machines from the HUD
+- Machine Control Program : Not required for monitoring, it's the program that is used to control machines from the HUD
 
 It can permit to monitor a maximum of **1368** Industry machines.
 
@@ -17,11 +17,11 @@ For the both programs, you do not have to rename any slot, the script will detec
 
 *This program is not required if you only want to monitor machine status, it's only used in machine control*
 
-Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) file from the Machine Control Program directory and paste it on a programming board in game. (Right click > advanced > copy lua configuration from clipboard)
+Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) file from the Machine Control Program directory and paste it on a programming board in the game. (Right click > advanced > copy Lua configuration from clipboard)
 
 This programming board must be connected to a databank.
 
-A receiver is used to switch on the board for data update. This is not requiring a slot but the link must be set from the reciver to the board. (You can add a relay if you need to enable several board at a time).
+A receiver is used to switch on the board for data update. This is not requiring a slot, but the link must be set from the receiver to the board. (You can add a relay if you need to enable several board at a time).
 
 Set a default channel on the receiver. (you will have to set it on the Master program after)
 
@@ -29,11 +29,13 @@ Connect the board to the machines you want to monitor. No changes needed on that
 
 #### Master Program
 
-Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20program/config.json) file from the Master Program directory and paste it on a programming board in game.
+Simply copy the content of the [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20program/config.json) file from the Master Program directory and paste it on a programming board in the game.
+
+***If you want to integrate schematic tracking, you must link the container containing all the schematics in your industry to this programming panel before any other links.***
 
 This programming board must be linked to the core.
 
-If you want to use the machine control function, you must also link it to an emitter and to all the databanks used for Data Collection part. You will also need to set the channels name in LUA Parameters (right click on the board, advanced, edit lua parameters). You can use the same channel on several types if you do not have one receiver for each type (take care of the amount of board, if too many boards, you can have errors, depending on your PC ressources).
+If you want to use the machine control function, you must also link it to an emitter and to all the databanks used for Data Collection part. You will also need to set the channels name in LUA Parameters (right-click on the board, advanced, edit Lua parameters). You can use the same channel on several types if you do not have one receiver for each type (take care of the amount of board, if too many boards, you can have errors, depending on your PC resources).
 
 If you see a machine type you do not have on your construct, just skip it, it will not be used.
 
@@ -43,11 +45,11 @@ You can also set the same channel on several machine types if you are using on r
 
 For monitoring Only:
 
-![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_MONITORING.jpg?raw=true)
+![Full Mounting Scheme](https://user-images.githubusercontent.com/28439359/220432720-39b3b791-7090-4a0f-b348-75db4ae61ed0.png)
 
 Full Mounting With Control:
 
-![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
+![Full Mounting Scheme](https://user-images.githubusercontent.com/28439359/220433914-36f6d12d-8cad-4b5b-b166-92e70f8edfae.png)
 
 #### Storage Monitoring
 
