@@ -5,25 +5,25 @@ Ce HUD utilise deux programmes :
 - le `Master Program` ou programme maitre : C'est lui qui affiche le HUD sur l'écran.
 - le `Machine Control Program` ou programme de controle des machines : il est facultatif, il permet le contrôle des machines qui lui seront reliées.
 
-Ce HUD, en prenant en compte l'ensemble des liens possible permet de superviser jusqu'a 1368 machines.
+Ce HUD, en prenant en compte l'ensemble des liens possible, permet de superviser jusqu'à 1368 machines.
 
-Pour chacun des programmes, vous n'avez pas a renommer les slots ou quoi que ce soit, le script se charge de détecter lui même quoi est connecté où.
+Pour chacun des programmes, vous n'avez pas à renommer les slots ou quoi que ce soit, le script se charge de détecter lui-même quoi est connecté où.
 
 # Installation
 
 #### Machine Control Program
 
-*Ce Programme n'est pas obligatoire, il ne sert que pour le contrôle a distance des machines*
+*Ce Programme n'est pas obligatoire, il ne sert que pour le contrôle à distance des machines*
 
-Pour ce programme, copiez simplement le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) qui se trouve dans le dossier `Machine Control Program` puis une fois en jeu, faites un clic droit sur le panneau de programmation (Programming Board), sélectionnez Avancé puis cliquez sur Coller la configuration LUA depuis le presse papier
+Pour ce programme, copiez simplement le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Machine%20Control%20Program/config.json) qui se trouve dans le dossier `Machine Control Program` puis une fois en jeu, faites un clic droit sur le panneau de programmation (Programming Board), sélectionnez Avancé, puis cliquez sur Coller la configuration LUA depuis le presse-papier.
 
-Pour fonctionner, le panneau de programmation doit être connecté a une Banque de données (Databank)
+Pour fonctionner, le panneau de programmation doit être connecté à une Banque de données (Databank)
 
 Un récepteur (receiver) est utilisé pour activer le panneau de programmation automatiquement (peu importe la taille du récepteur, un XS fera l'affaire).
 
 Il ne requiert aucun slot, vous devez le lier en partant du récepteur vers le panneau de programmation (le lien sera alors bleu et non vert).
 
-Si vous devez activer plusieurs panneaux de programmation a un même récepteur, vous pouvez ajouter un relai (relay) entre le récepteur et les panneaux de programmation.
+Si vous devez activer plusieurs panneaux de programmation à un même récepteur, vous pouvez ajouter un relai (relay) entre le récepteur et les panneaux de programmation.
 
 Faites un clic droit sur le récepteur pour définir le canal par défaut qu'il utilisera. Vous pouvez choisir ce que vous voulez.
 
@@ -33,11 +33,13 @@ Connectez ensuite le panneau de programmation sur les machines que vous souhaite
 
 Comme pour le Data Collection Program, il suffit de copier le contenu du fichier [config.json](https://raw.githubusercontent.com/Jericho1060/DU-Industry-HUD/main/Master%20program/config.json) qui se trouve dans le dossier `Master Program` puis, sur le panneau de programmation, collez la configuration lua.
 
+***Si vous souhaitez intégrer le suivi des schémas, vous devez relier sur ce panneau de programmation, avant tous les autres liens, le conteneur contenant tous les schémas de votre industrie.***
+
 Ce panneau de programmation doit impérativement être relié au Core du construct sur lequel il se trouve.
 
-Si vous souhaitez utiliser la fonction de controle des machines, il devra aussi être relié a un émetteur (emitter) et à toutes les banques de données utilisée pour les Machine Control Program. Dans ce cas, vous devez aussi configurer les cannaux de communication utilisé par les receiver dans le programme: dans les paramètres LUA (clic droit sur le panneau de programmation > avancé > Modifier les paramètres LUA), vous devez changez les différents canaux utilisés pour activer les Machine Control Program en fonction de ce que vous avez saisi sur les récepteurs. ***ATTENTION: sur ce panneau de programmation, les canaux, doivent être entre guillemets***
+Si vous souhaitez utiliser la fonction de controle des machines, il devra aussi être relié a un émetteur (emitter) et à toutes les banques de données utilisées pour les Machines Control Program. Dans ce cas, vous devez aussi configurer les cannaux de communication utilisée par les receiver dans le programme : dans les paramètres LUA (clic droit sur le panneau de programmation > avancé > Modifier les paramètres LUA), vous devez changer les différents canaux utilisés pour activer les Machine Control Program en fonction de ce que vous avez saisi sur les récepteurs. ***ATTENTION : sur ce panneau de programmation, les canaux, doivent être entre guillemets***
 
-Si vous avez peu de machines d'un même type, et que vous les avez raccordées a un même récepteur, vous pouvez saisir la même valeur dans plusieurs champs.
+Si vous avez peu de machines d'un même type, et que vous les avez raccordées à un même récepteur, vous pouvez saisir la même valeur dans plusieurs champs.
 
 Si vous n'avez pas un certain type de machine, ce n'est pas important, le canal peut contenir n'importe quelle valeur, il ne sera pas utilisé.
 
@@ -53,21 +55,21 @@ Montage complet avec contrôle des machines :
 
 #### Supervision du stockage
 
-Le HUD permet de suivre le contenu d'un grand nombre de conteneur a condition de bien les nommer et qu'il ne contiennent qu'un seul type d'objets.
+Le HUD permet de suivre le contenu d'un grand nombre de conteneurs à condition de bien les nommer et qu'ils ne contiennent qu'un seul type d'objets.
 
-Vous devez les renommer en respectant le modèle suivant:
+Vous devez les renommer en respectant le modèle suivant :
 - `<prefix>_<itemId>_<containserSize>_<amountOfContainers>` pour les HUB (connexion de conteneurs)
 - `<prefix>_<itemId>` pour les conteneurs seuls
 
-Voici le détail de chacune des parties du modèle:
-- `<prefix>` : doit être remplacé par un préfixe, il peut y en avoir plusieurs de spécifiés dans un paramètre LUA, par défaut, les préfixes du script https://github.com/Jericho1060/du-storage-monitoring sont disponible (s1, s2, s3, s4, s5, s6, s7, s8, s9) mais d'autres peuvent être ajoutés, il n'y a pas de limites
+Voici le détail de chacune des parties du modèle :
+- `<prefix>` : doit être remplacé par un préfixe, il peut y en avoir plusieurs de spécifiés dans un paramètre LUA, par défaut, les préfixes du script https://github.com/Jericho1060/du-storage-monitoring sont disponibles (s1, s2, s3, s4, s5, s6, s7, s8, s9) mais d'autres peuvent être ajoutés, il n'y a pas de limites
 - `<itemId>` : l'ID unique de l'objet dans la base de données de Dual Universe. La liste des ID disponibles avec une fonction de recherche en français est disponible ici : https://du-lua.dev
 - `<containserSize>` : la taille des conteneurs liés au HUD, ils doivent tous être de la même taille. Les valeurs possibles sont XS, S, M, L, XL, XXL. Le script ne supporte pour le moment que les conteneurs basiques
 - `<amountOfContainers>` : le nombre de conteneurs reliés au hub
 
 #### Options
 
-En modifiant les paramètres LUA, vous trouverez aussi ces options:
+En modifiant les paramètres LUA, vous trouverez aussi ces options :
 
 - fontSize: modifie la taille du texte dans le HUD
 - displayType : le displayType du HUD par défaut, par défaut sur 0, les valeurs possibles sont :  0=ALL, 1=Table, 2=Augmented Reality
@@ -86,7 +88,7 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options:
 - enable3DPrinterMonitoring: active ou désactive la supervision des Imprimantes 3D
 - enableTransferMonitoring: active ou désactive la supervision des unités de transfert
 - elementsByPage : combien d'éléments sont affichés sur chaque page du HUD (20 par defaut)
-- maxAmountOfElementsLoadedByFrame: par défaut sur 500, indique le nombre d'élément chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreur de CPU au démarrage du programme
+- maxAmountOfElementsLoadedByFrame: par défaut sur 500, indique le nombre d'éléments chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreurs de CPU au démarrage du programme
 - machinesRefreshedByFrame: par défaut sur 100, indique le nombre de machines ou conteneurs raffraichis par frame sut votre pc, si vous jouez en 30 FPS, vous pourrez donc recharger 3000 machines et 3000 conteneurs par seconde
 - channel_for_refiner : par défaut sur "receiver_refiner" le canal du récepteur pour contrôler les raffineries de minerai
 - channel_for_assembly : par défaut sur "receiver_assembly" le canal du récepteur pour contrôler les lignes d'assemblage
