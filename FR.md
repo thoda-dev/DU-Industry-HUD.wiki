@@ -47,11 +47,11 @@ Si vous n'avez pas un certain type de machine, ce n'est pas important, le canal 
 
 Uniquement pour la supervision :
 
-![Monitoring Only Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_MONITORING.jpg?raw=true)
+![Monitoring Only Mounting Scheme](https://user-images.githubusercontent.com/28439359/220432720-39b3b791-7090-4a0f-b348-75db4ae61ed0.png)
 
 Montage complet avec contrôle des machines :
 
-![Full Mounting Scheme](https://github.com/Jericho1060/DU-Industry-HUD/blob/main/ressources/images/DU_Industry_HUD_Mounting_FULL.jpg?raw=true)
+![Full Mounting Scheme](https://user-images.githubusercontent.com/28439359/220433914-36f6d12d-8cad-4b5b-b166-92e70f8edfae.png)
 
 #### Supervision du stockage
 
