@@ -81,6 +81,7 @@ By editing lua parameters on the Master Program, you can customize some options
 - enableMetalworkMonitoring: enable or disable the Metalworks monitoring
 - enable3DPrinterMonitoring: enable or disable the 3D Printers monitoring
 - enableTransferMonitoring: enable or disable the transfer units monitoring
+- enableStorageMonitoring: enable or disable the storage monitoring
 - elementsByPage : How many elements are displayed on each page on the HUD (set to 20 by default)
 - maxAmountOfElementsLoadedByFrame: By default 500, the number of element loaded by frame when starting the script, if you have CPU Load Error on start, lower that value
 - machinesRefreshedByFrame: By default 100, the amount of machines and storage elements updated by frame if you are playing at 30 FPS, you will refresh 3000 industries and 3000 each second
