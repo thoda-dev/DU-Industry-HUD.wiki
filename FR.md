@@ -87,6 +87,7 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options :
 - enableMetalworkMonitoring: active ou désactive la supervision des Industries métalurgiques
 - enable3DPrinterMonitoring: active ou désactive la supervision des Imprimantes 3D
 - enableTransferMonitoring: active ou désactive la supervision des unités de transfert
+- enableStorageMonitoring: active ou désactive la supervision du stockage
 - elementsByPage : combien d'éléments sont affichés sur chaque page du HUD (20 par defaut)
 - maxAmountOfElementsLoadedByFrame: par défaut sur 500, indique le nombre d'éléments chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreurs de CPU au démarrage du programme
 - machinesRefreshedByFrame: par défaut sur 100, indique le nombre de machines ou conteneurs raffraichis par frame sut votre pc, si vous jouez en 30 FPS, vous pourrez donc recharger 3000 machines et 3000 conteneurs par seconde
