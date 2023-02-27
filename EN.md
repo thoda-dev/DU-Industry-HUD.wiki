@@ -86,7 +86,7 @@ By editing lua parameters on the Master Program, you can customize some options
 - maxAmountOfElementsLoadedByFrame: By default 500, the number of element loaded by frame when starting the script, if you have CPU Load Error on start, lower that value
 - machinesRefreshedByFrame: By default 100, the amount of machines and storage elements updated by frame if you are playing at 30 FPS, you will refresh 3000 industries and 3000 each second
 - machineDetailDisplayDistance: the distance in meters to display the machine details (default 0 for all)
-- ARMaxDistance: the maximum distance from you in meters to display AR info on machine (default to 225 for a full core)
+- ARMaxDistance: the maximum distance from you in meters to display AR info on machine (default to 225 for a full construct)
 - displayType: the default display type: 0=ALL, 1=Table, 2=Augmented Reality
 - displayMode: the default display type: 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
 - sortingType: the default sorting of elements in table: 1=Element Name, 2=Item in containers or product of industries, 3=Element ID
