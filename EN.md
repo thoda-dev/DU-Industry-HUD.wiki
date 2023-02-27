@@ -72,7 +72,7 @@ By editing lua parameters on the Master Program, you can customize some options
 - showRecipeData : Display or not recipe ingredients on the machine detail
 - enableRefinerMonitoring: enable or disable the Refiners monitoring
 - enableAssemblyMonitoring: enable or disable the Assembly lines monitoring
-- enableSmelterMonitoring: enable or diasble the Smelters monitoring
+- enableSmelterMonitoring: enable or disable the Smelters monitoring
 - enableChemicalMonitoring: enable or disable the Chemical industries monitoring
 - enableElectronicsMonitoring: enable or disable the Electronics Industries monitoring
 - enableGlassMonitoring: enable or disable the Glass Furnace monitoring
@@ -85,6 +85,11 @@ By editing lua parameters on the Master Program, you can customize some options
 - elementsByPage : How many elements are displayed on each page on the HUD (set to 20 by default)
 - maxAmountOfElementsLoadedByFrame: By default 500, the number of element loaded by frame when starting the script, if you have CPU Load Error on start, lower that value
 - machinesRefreshedByFrame: By default 100, the amount of machines and storage elements updated by frame if you are playing at 30 FPS, you will refresh 3000 industries and 3000 each second
+- machineDetailDisplayDistance: the distance in meters to display the machine details (default 0 for all)
+- ARMaxDistance: the maximum distance from you in meters to display AR info on machine (default to 225 for a full core)
+- displayType: the default display type: 0=ALL, 1=Table, 2=Augmented Reality
+- displayMode: the default display type: 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- sortingType: the default sorting of elements in table: 1=Element Name, 2=Item in containers or product of industries, 3=Element ID
 - channel_for_refiner: By default "receiver_refiner"  receiver channel to send orders to refiners
 - channel_for_assembly: By default "receiver_assembly"  receiver channel to send orders to assembly lines
 - channel_for_smelter: By default "receiver_smelters"  receiver channel to send orders to smelters
