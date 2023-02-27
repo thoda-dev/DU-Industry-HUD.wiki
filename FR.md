@@ -91,6 +91,11 @@ En modifiant les paramètres LUA, vous trouverez aussi ces options :
 - elementsByPage : combien d'éléments sont affichés sur chaque page du HUD (20 par defaut)
 - maxAmountOfElementsLoadedByFrame: par défaut sur 500, indique le nombre d'éléments chargé par seconde au démarrage du script, diminuez cette valeur si vous avez des erreurs de CPU au démarrage du programme
 - machinesRefreshedByFrame: par défaut sur 100, indique le nombre de machines ou conteneurs raffraichis par frame sut votre pc, si vous jouez en 30 FPS, vous pourrez donc recharger 3000 machines et 3000 conteneurs par seconde
+- machineDetailDisplayDistance: la distance en mètres pour affiches les informations détaillées en la pointant avec le curseur en mode AR(0 par défaut pour toutes)
+- ARMaxDistance: la distance maximum qui vous sépare d'une machine pour afficher ses informations en mode AR (225 par défaut pour le construct complet)
+- displayType: le type d'affichage par défaut: 0=ALL, 1=Table, 2=Augmented Reality
+- displayMode: le mode d'affichage par défaut: 0=ALL, 1=Industry Only, 2=Storage Only, 3=None
+- sortingType: le trie par défaut des éléments dans la vue table: 1=Element Name, 2=Item in containers or product of industries, 3=Element ID
 - channel_for_refiner : par défaut sur "receiver_refiner" le canal du récepteur pour contrôler les raffineries de minerai
 - channel_for_assembly : par défaut sur "receiver_assembly" le canal du récepteur pour contrôler les lignes d'assemblage
 - channel_for_smelter : par défaut sur "receiver_smelters" le canal du récepteur pour contrôler les fonderies
